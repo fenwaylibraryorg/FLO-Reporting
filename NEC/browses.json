@@ -1,0 +1,19 @@
+{
+    "displayName": "In House Use Counts by Date Range",
+    "description": "In house use counts. FOLIO counts items that are checked in while in the Available status as in house use.",
+    "instructions": "Choose a start and end check in date",
+    "parameters": [
+        {
+            "name": "start_checkin_date",
+            "displayName": "Earliest check in date",
+            "type": "date",
+            "required": false
+        },
+        {
+            "name": "end_checkin_date",
+            "displayName": "Latest check in date",
+            "type": "date",
+            "required": false
+        }
+    ]
+}
