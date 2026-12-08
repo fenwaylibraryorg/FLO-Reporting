@@ -27,7 +27,7 @@ total_loans as
   select jsonb_extract_path_text(loan.jsonb, 'itemId') :: uuid as item_id, 
   count(*) as loans
   from folio_circulation.loan
-  where jsonb_extract_path_text(loan.jsonb, 'loanDate') :: timestamp between start_loan_date and end_loan_date date
+  where jsonb_extract_path_text(loan.jsonb, 'loanDate') :: timestamp between start_loan_date and end_loan_date
   group by item_id
   )
 select distinct 
