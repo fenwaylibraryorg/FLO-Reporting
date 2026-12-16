@@ -3,7 +3,7 @@
 DROP FUNCTION IF EXISTS shelfList;
 
 CREATE FUNCTION shelfList(
-  shelving_location text,
+  shelving_location text DEFAULT '%',
   call_no text DEFAULT ''
 )
 RETURNS TABLE(
