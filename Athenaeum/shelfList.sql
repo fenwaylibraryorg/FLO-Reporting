@@ -3,7 +3,7 @@
 DROP FUNCTION IF EXISTS shelfList;
 
 CREATE FUNCTION shelfList(
-  shelving_location text[],
+  shelving_location text,
   call_no text DEFAULT ''
 )
 RETURNS TABLE(
@@ -51,7 +51,7 @@ left join folio_inventory.instance__t it on (hrt.instance_id = it.id)
 left join inst_contributors ic2 on (it.id = ic2.instance_id)
 left join inst_publishers ip on (it.id = ip.instance_id) 
 left join hdg_statements hs on (hs.holdings_id = hrt.id) 
-where hrt.call_number like call_no and lt.code in (shelving_location) 
+where hrt.call_number like call_no and lt.code ilike shelving_location 
 order by hrt.call_number
 $$
 LANGUAGE SQL
