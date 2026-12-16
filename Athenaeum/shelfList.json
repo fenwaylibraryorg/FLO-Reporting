@@ -1,11 +1,11 @@
 {
     "displayName": "Shelflist by Call Number and Location",
     "description": "ShelfList by Call Number and Location",
-    "instructions": "Input the beginning of the call number with wildcard % (Example: :8%)",
+    "instructions": "Input the beginning of the call number with wildcard % (Example: :8%). The shelving location is optional and case-insensitive. You can input a partial location name with wildcard % (Example: cutter%)",
     "parameters": [
         {
             "name": "shelving_location",
-            "displayName": "Shelving Location List (comma separated)",
+            "displayName": "Shelving Location",
             "type": "text",
             "required": false
         }
