@@ -6,7 +6,7 @@
         {
             "name": "shelving_location",
             "displayName": "Shelving Location List (comma separated)",
-            "type": "text[]",
+            "type": "text",
             "required": false
         }
       ,
