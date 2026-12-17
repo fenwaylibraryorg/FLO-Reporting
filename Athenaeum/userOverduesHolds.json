@@ -1,0 +1,13 @@
+{
+    "displayName": "Users with Overdue Checkouts with Holds",
+    "description": "Users with Overdue Checkouts with Holds",
+    "instructions": "For unexpired users input true, for expired users input false (case insensitive). Leave blank to see all overdue checkouts with holds.",
+    "parameters": [
+              {
+            "name": "user_active",
+            "displayName": "User Active?",
+            "type": "text",
+            "required": false
+        }
+    ]
+}
